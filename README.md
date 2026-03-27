@@ -69,3 +69,5 @@ $$R_e = r_{survive} + r_{esc} + r_{chased} + r_{los\_break} + r_{smooth} + r_{re
 # 安装基础依赖
 pip install gymnasium torch numpy pandas matplotlib
 ```
+
+
